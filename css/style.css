@@ -137,7 +137,13 @@ a { color: inherit; text-decoration: none; }
   gap: 0.6rem;
   color: var(--pearl);
 }
-.logo-mark { width: 42px; height: 42px; flex-shrink: 0; }
+.logo-mark {
+  width: 42px; height: 42px; flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  display: block;
+}
+.logo-mark img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .logo-word {
   font-size: 1.05rem;
   font-weight: 700;
@@ -145,6 +151,7 @@ a { color: inherit; text-decoration: none; }
   margin: 0;
 }
 .logo-word-footer { font-size: 1.3rem; }
+.footer-brand { display: flex; align-items: center; gap: 0.65rem; margin-bottom: 0.5rem; }
 
 .nav-links {
   display: flex;
@@ -199,7 +206,9 @@ a { color: inherit; text-decoration: none; }
 .hero-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(7,15,28,0.55) 0%, rgba(7,15,28,0.75) 55%, rgba(7,15,28,0.95) 100%);
+  background:
+    linear-gradient(90deg, rgba(7,15,28,0.88) 0%, rgba(7,15,28,0.5) 45%, rgba(7,15,28,0.15) 75%),
+    linear-gradient(180deg, rgba(7,15,28,0.3) 0%, rgba(7,15,28,0.45) 55%, rgba(7,15,28,0.85) 100%);
 }
 
 .hero-content {
@@ -238,54 +247,37 @@ a { color: inherit; text-decoration: none; }
 }
 .hero-dots span.is-active { background: var(--blue-bright); }
 
-/* ---------------- Photo placeholders ----------------
-   These stand in for real photography until final assets are supplied.
-   Swap each .photo-placeholder div for an <img> with the matching photo. */
-.photo-placeholder {
+/* ---------------- Photo frames ----------------
+   Wraps a real <img> with consistent sizing/cropping, and an optional
+   .photo-caption overlay for editorial-style captions. */
+.photo-frame {
   position: relative;
   width: 100%;
   height: 100%;
   min-height: 220px;
   border-radius: var(--radius);
   overflow: hidden;
-  display: flex;
-  align-items: flex-end;
-  background: linear-gradient(135deg, var(--navy-2), var(--blue-deep));
-}
-.photo-placeholder::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image:
-    repeating-linear-gradient(45deg, rgba(255,255,255,0.05) 0 2px, transparent 2px 14px);
-}
-.photo-placeholder::after {
-  content: attr(data-label);
-  position: relative;
-  z-index: 1;
   display: block;
+}
+.photo-frame img {
   width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.photo-caption {
+  position: absolute;
+  z-index: 1;
+  left: 0; right: 0; bottom: 0;
   padding: 0.9rem 1.1rem;
   font-size: 0.78rem;
   letter-spacing: 0.3px;
-  color: rgba(246,244,238,0.75);
-  background: linear-gradient(0deg, rgba(0,0,0,0.55), transparent);
+  color: rgba(246,244,238,0.9);
+  background: linear-gradient(0deg, rgba(0,0,0,0.6), transparent);
 }
 
-.hero-slide.photo-placeholder { border-radius: 0; min-height: 100%; }
-.hero-slide.photo-placeholder::after { font-size: 0.85rem; padding: 1.5rem; }
-
-.ph-editorial-1, .ph-editorial-2, .ph-editorial-3, .ph-editorial-4 {
-  background: linear-gradient(135deg, #1a2330, #05070c 60%);
-}
-.ph-poles { background: linear-gradient(135deg, var(--blue-deep), var(--navy)); }
-.ph-hoop { background: linear-gradient(135deg, #123454, var(--navy)); }
-.ph-silks { background: linear-gradient(135deg, #0f2e4e, var(--navy-2)); }
-.ph-hammock { background: linear-gradient(135deg, #16436b, var(--navy)); }
-.ph-studio-1, .ph-studio-2, .ph-studio-3, .ph-studio-4 {
-  background: linear-gradient(135deg, var(--blue-deep), #06111e);
-}
-.ph-graduation { background: linear-gradient(135deg, #1e5f8c, var(--navy)); }
+.hero-slide.photo-frame { border-radius: 0; min-height: 100%; }
+.hero-slide.photo-frame .photo-caption { font-size: 0.85rem; padding: 1.5rem; }
 
 /* ---------------- About ---------------- */
 .about-grid {
@@ -296,6 +288,15 @@ a { color: inherit; text-decoration: none; }
 }
 .about-copy p { color: rgba(246,244,238,0.85); }
 .about-copy strong { color: var(--pearl); }
+
+.about-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1.75rem 0;
+  max-width: 420px;
+}
+.about-photos .photo-frame { aspect-ratio: 3/4; }
 
 .badge-row {
   display: flex;
@@ -318,15 +319,18 @@ a { color: inherit; text-decoration: none; }
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 34px; height: 34px;
+  width: 40px; height: 40px;
   border-radius: 50%;
   background: var(--blue);
   color: #fff;
   font-size: 0.65rem;
   font-weight: 700;
   flex-shrink: 0;
+  overflow: hidden;
+  padding: 3px;
 }
-.badge-chip-stat .badge-mark { background: var(--pearl); color: var(--navy); flex-direction: column; line-height: 1; font-size: 0.9rem; }
+.badge-mark img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
+.badge-chip-stat .badge-mark { background: var(--pearl); color: var(--navy); flex-direction: column; line-height: 1; font-size: 0.9rem; padding: 0; }
 .badge-chip-stat .badge-mark small { font-size: 0.5rem; font-weight: 600; }
 
 .specialties { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius); padding: 1.75rem; }
@@ -343,7 +347,7 @@ a { color: inherit; text-decoration: none; }
   margin: 2.5rem 0 3rem;
 }
 .equipment-card { min-width: 0; }
-.equipment-card .photo-placeholder { height: auto; aspect-ratio: 4/5; margin-bottom: 1rem; }
+.equipment-card .photo-frame { height: auto; aspect-ratio: 4/5; margin-bottom: 1rem; }
 .equipment-card h3 { margin-bottom: 0.3rem; }
 .equipment-card p { color: #444; font-size: 0.92rem; }
 
@@ -427,7 +431,7 @@ a { color: inherit; text-decoration: none; }
   gap: 1.1rem;
 }
 .gallery-item { aspect-ratio: 1; min-width: 0; }
-.gallery-item .photo-placeholder { border-radius: 10px; }
+.gallery-item .photo-frame { border-radius: 10px; }
 .gallery-item.is-hidden { display: none; }
 
 /* ---------------- Contact ---------------- */
