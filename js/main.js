@@ -1,7 +1,6 @@
 // ---- WhatsApp number used across CTAs (E.164, no + or spaces) ----
-// TODO: replace with the studio's real WhatsApp number.
-const WHATSAPP_NUMBER = '27000000000';
-const CONTACT_EMAIL = 'hello@nauticalaerialfitness.co.za';
+const WHATSAPP_NUMBER = '27769457822';
+const CONTACT_EMAIL = 'Tash4surf@gmail.com';
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
