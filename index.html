@@ -233,50 +233,40 @@
     <h2>Studio life, in and out of the air</h2>
     <p class="section-lead">A mix of editorial portfolio work and real moments from our students and classes.</p>
 
-    <div class="gallery-carousels">
-      <div class="gallery-carousel">
-        <h3 class="gallery-carousel-title">Portfolio</h3>
-        <div class="carousel-slides">
-          <div class="carousel-slide is-active photo-frame"><img src="assets/images/hero/hero-bw-01.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/about/about-tutu-02.JPG" alt="Editorial pole &amp; tutu series"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-02.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-03.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/about/about-tutu-03.JPG" alt="Editorial pole &amp; tutu series"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-05.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-06.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/about/about-tutu-04.JPG" alt="Editorial pole &amp; tutu series"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-07.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-08.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/about/about-tutu-07.JPG" alt="Editorial pole &amp; tutu series"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-09.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-10.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-11.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-12.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-14.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/hero/hero-bw-15.JPG" alt="Editorial B&amp;W aerial pole study"></div>
-        </div>
-      </div>
+    <div class="gallery-filters" role="tablist" aria-label="Filter gallery">
+      <button class="filter-btn is-active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="portfolio">Portfolio</button>
+      <button class="filter-btn" data-filter="studio">Studio &amp; Students</button>
+      <button class="filter-btn" data-filter="milestones">Milestones</button>
+    </div>
 
-      <div class="gallery-carousel">
-        <h3 class="gallery-carousel-title">Studio &amp; Students</h3>
-        <div class="carousel-slides">
-          <div class="carousel-slide is-active photo-frame"><img src="assets/images/gallery/gallery-studio-01.JPG" alt="Studio training session"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/gallery/gallery-studio-02.JPG" alt="Studio training session"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/gallery/gallery-studio-03.JPG" alt="Studio training session"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/gallery/gallery-studio-04.JPG" alt="Studio training session"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/gallery/gallery-studio-05.JPG" alt="Studio training session"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/gallery/gallery-studio-06.JPG" alt="Studio training session"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/gallery/gallery-studio-07.JPG" alt="Studio training session"></div>
-          <div class="carousel-slide photo-frame"><img src="assets/images/gallery/gallery-studio-08.JPG" alt="Studio training session"></div>
-        </div>
-      </div>
-
-      <div class="gallery-carousel">
-        <h3 class="gallery-carousel-title">Milestones</h3>
-        <div class="carousel-slides">
-          <div class="carousel-slide is-active photo-frame"><img src="assets/images/gallery/gallery-students-certificates.JPG" alt="Students celebrating graduation &amp; certification day"></div>
-        </div>
-      </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item" data-cat="studio"><div class="photo-frame"><img src="assets/images/gallery/gallery-studio-01.JPG" alt="Studio training session"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-01.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="studio"><div class="photo-frame"><img src="assets/images/gallery/gallery-studio-02.JPG" alt="Studio training session"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/about/about-tutu-02.JPG" alt="Editorial pole &amp; tutu series"></div></div>
+      <div class="gallery-item" data-cat="milestones"><div class="photo-frame"><img src="assets/images/gallery/gallery-students-certificates.JPG" alt="Students celebrating graduation &amp; certification day"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-02.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="studio"><div class="photo-frame"><img src="assets/images/gallery/gallery-studio-03.JPG" alt="Studio training session"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-03.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="studio"><div class="photo-frame"><img src="assets/images/gallery/gallery-studio-04.JPG" alt="Studio training session"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/about/about-tutu-03.JPG" alt="Editorial pole &amp; tutu series"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-05.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="studio"><div class="photo-frame"><img src="assets/images/gallery/gallery-studio-05.JPG" alt="Studio training session"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-06.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/about/about-tutu-04.JPG" alt="Editorial pole &amp; tutu series"></div></div>
+      <div class="gallery-item" data-cat="studio"><div class="photo-frame"><img src="assets/images/gallery/gallery-studio-06.JPG" alt="Studio training session"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-07.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-08.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="studio"><div class="photo-frame"><img src="assets/images/gallery/gallery-studio-07.JPG" alt="Studio training session"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/about/about-tutu-07.JPG" alt="Editorial pole &amp; tutu series"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-09.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="studio"><div class="photo-frame"><img src="assets/images/gallery/gallery-studio-08.JPG" alt="Studio training session"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-10.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-11.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-12.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-14.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
+      <div class="gallery-item" data-cat="portfolio"><div class="photo-frame"><img src="assets/images/hero/hero-bw-15.JPG" alt="Editorial B&amp;W aerial pole study"></div></div>
     </div>
   </div>
 </section>

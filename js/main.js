@@ -39,28 +39,20 @@ if (slides.length) {
   }, 5000);
 }
 
-// ---- Gallery carousels: each category auto-rotates through its own photos ----
-document.querySelectorAll('.gallery-carousel').forEach(carousel => {
-  const slides = carousel.querySelectorAll('.carousel-slide');
-  if (slides.length <= 1) return;
+// ---- Gallery filters ----
+const filterButtons = document.querySelectorAll('.filter-btn');
+const galleryItems = document.querySelectorAll('.gallery-item');
 
-  let active = 0;
-  const advance = () => {
-    slides[active].classList.remove('is-active');
-    active = (active + 1) % slides.length;
-    slides[active].classList.add('is-active');
-  };
+filterButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterButtons.forEach(b => b.classList.remove('is-active'));
+    btn.classList.add('is-active');
+    const filter = btn.dataset.filter;
 
-  // stagger each carousel's timing so they don't all cut at once
-  const intervalMs = 3200 + Math.random() * 1800;
-  let timer = setInterval(advance, intervalMs);
-
-  // click/tap to advance manually, resetting the auto-advance timer
-  const slidesWrap = carousel.querySelector('.carousel-slides');
-  slidesWrap.addEventListener('click', () => {
-    advance();
-    clearInterval(timer);
-    timer = setInterval(advance, intervalMs);
+    galleryItems.forEach(item => {
+      const match = filter === 'all' || item.dataset.cat === filter;
+      item.classList.toggle('is-hidden', !match);
+    });
   });
 });
 
