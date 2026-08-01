@@ -246,8 +246,7 @@ a { color: inherit; text-decoration: none; }
 .hero-dots span.is-active { background: var(--blue-bright); }
 
 /* ---------------- Photo frames ----------------
-   Wraps a real <img> with consistent sizing/cropping, and an optional
-   .photo-caption overlay for editorial-style captions. */
+   Wraps a real <img> with consistent sizing/cropping. */
 .photo-frame {
   position: relative;
   width: 100%;
@@ -263,20 +262,9 @@ a { color: inherit; text-decoration: none; }
   object-fit: cover;
   display: block;
 }
-.photo-caption {
-  position: absolute;
-  z-index: 1;
-  left: 0; right: 0; bottom: 0;
-  padding: 0.9rem 1.1rem;
-  font-size: 0.78rem;
-  letter-spacing: 0.3px;
-  color: rgba(246,244,238,0.9);
-  background: linear-gradient(0deg, rgba(0,0,0,0.6), transparent);
-}
 
 .hero-slide.photo-frame { position: absolute; inset: 0; border-radius: 0; min-height: 100%; }
-.hero-slide.photo-frame img { object-position: center top; }
-.hero-slide.photo-frame .photo-caption { font-size: 0.85rem; padding: 1.5rem; }
+.hero-slide.photo-frame img { object-position: center 20%; }
 
 /* ---------------- About ---------------- */
 .about-grid {
@@ -336,6 +324,20 @@ a { color: inherit; text-decoration: none; }
 .specialty-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.9rem; }
 .specialty-list li { display: flex; align-items: center; gap: 0.75rem; font-size: 0.95rem; }
 .specialty-icon { font-size: 1.2rem; }
+
+.specialty-feature {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  background: rgba(30,144,214,0.14);
+  border: 1px solid rgba(56,182,255,0.35);
+  border-radius: calc(var(--radius) - 4px);
+  padding: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+.specialty-feature-icon { font-size: 1.7rem; line-height: 1; flex-shrink: 0; }
+.specialty-feature h3 { font-size: 1rem; margin-bottom: 0.35rem; color: var(--pearl); }
+.specialty-feature p { font-size: 0.88rem; color: rgba(246,244,238,0.85); margin: 0; }
 
 /* ---------------- Equipment / Classes ---------------- */
 .equipment-grid {
