@@ -214,13 +214,13 @@ a { color: inherit; text-decoration: none; }
   position: relative;
   z-index: 2;
   color: var(--pearl);
-  max-width: 780px;
+  max-width: 960px;
   padding-top: 2rem;
 }
 .hero-content .eyebrow { color: var(--blue-bright); }
 .hero-tagline {
   font-size: 1.2rem;
-  max-width: 560px;
+  max-width: 720px;
   opacity: 0.9;
 }
 .hero-ctas {
