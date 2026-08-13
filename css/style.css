@@ -456,9 +456,10 @@ a { color: inherit; text-decoration: none; }
   margin-top: 2.5rem;
   align-items: start;
 }
+.contact-grid > * { min-width: 0; }
 
-.map-embed { border-radius: var(--radius); overflow: hidden; margin-bottom: 1.25rem; border: 1px solid rgba(255,255,255,0.15); }
-.map-embed iframe { display: block; filter: grayscale(0.15) contrast(1.05); }
+.map-embed { width: 100%; border-radius: var(--radius); overflow: hidden; margin-bottom: 1.25rem; border: 1px solid rgba(255,255,255,0.15); aspect-ratio: 16/9; }
+.map-embed iframe { display: block; width: 100%; height: 100%; filter: grayscale(0.15) contrast(1.05); }
 
 address { font-style: normal; opacity: 0.85; margin-bottom: 1.25rem; line-height: 1.5; }
 
@@ -552,6 +553,7 @@ address { font-style: normal; opacity: 0.85; margin-bottom: 1.25rem; line-height
   .class-types, .pricing-grid { grid-template-columns: repeat(2, 1fr); }
   .price-card-featured { transform: none; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .map-embed { aspect-ratio: 16/9; max-height: 200px; }
 }
 
 @media (max-width: 720px) {
