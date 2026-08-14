@@ -39,23 +39,6 @@ if (slides.length) {
   }, 5000);
 }
 
-// ---- Gallery filters ----
-const filterButtons = document.querySelectorAll('.filter-btn');
-const galleryItems = document.querySelectorAll('.gallery-item');
-
-filterButtons.forEach(btn => {
-  btn.addEventListener('click', () => {
-    filterButtons.forEach(b => b.classList.remove('is-active'));
-    btn.classList.add('is-active');
-    const filter = btn.dataset.filter;
-
-    galleryItems.forEach(item => {
-      const match = filter === 'all' || item.dataset.cat === filter;
-      item.classList.toggle('is-hidden', !match);
-    });
-  });
-});
-
 // ---- Booking form: builds a prefilled WhatsApp (or email) message ----
 function buildMessage(form) {
   const data = new FormData(form);

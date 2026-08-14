@@ -409,23 +409,9 @@ a { color: inherit; text-decoration: none; }
 .price-card-pt .pt-list strong { color: var(--blue-bright); }
 
 /* ---------------- Gallery ---------------- */
-.gallery-filters {
-  display: flex;
-  gap: 0.75rem;
-  flex-wrap: wrap;
-  margin: 2rem 0 1.75rem;
-}
-.filter-btn {
-  background: transparent;
-  border: 1px solid #ccc;
-  border-radius: 999px;
-  padding: 0.5rem 1.1rem;
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-  color: #333;
-}
-.filter-btn.is-active { background: var(--navy); color: var(--pearl); border-color: var(--navy); }
+.gallery-groups { margin-top: 2rem; }
+.gallery-group + .gallery-group { margin-top: 3rem; }
+.gallery-group h3 { margin-bottom: 1rem; }
 
 .gallery-grid {
   display: grid;
@@ -446,7 +432,6 @@ a { color: inherit; text-decoration: none; }
 }
 .gallery-item { aspect-ratio: 1; min-width: 0; }
 .gallery-item .photo-frame { border-radius: 10px; }
-.gallery-item.is-hidden { display: none; }
 
 /* ---------------- Contact ---------------- */
 .contact-grid {
@@ -573,7 +558,7 @@ address { font-style: normal; opacity: 0.85; margin-bottom: 1.25rem; line-height
   .nav-links .btn { justify-content: center; }
 
   .equipment-grid, .class-types, .pricing-grid { grid-template-columns: 1fr; }
-  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-grid { grid-template-columns: 1fr; }
   .price-card-featured { transform: none; }
   .hero { min-height: 100vh; }
 }
