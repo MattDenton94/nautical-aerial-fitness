@@ -498,6 +498,7 @@ address { font-style: normal; opacity: 0.85; margin-bottom: 1.25rem; line-height
 .footer-links { display: flex; gap: 1.5rem; flex-wrap: wrap; align-self: center; }
 .footer-links a:hover { color: var(--blue-bright); }
 .footer-copy { text-align: center; font-size: 0.8rem; opacity: 0.5; margin: 0; }
+.footer-copy a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
 /* ---------------- Sticky WhatsApp float ---------------- */
 .whatsapp-float {
